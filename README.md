@@ -16,7 +16,7 @@ I'm **looking for an internship**. Feel free to contact me: **tristan.lefort@epi
 ![CSFML](https://img.shields.io/badge/CSFML-8CC445?style=flat-square&logo=sfml&logoColor=white)
 ![Valgrind](https://img.shields.io/badge/Valgrind-555555?style=flat-square)
 
-<sub>Before Epitech: Python and SQL in high school, Java for Minecraft plugins, a bit of HTML/CSS.</sub>
+<sub>Before Epitech: Python and SQL in high school, Java for Minecraft plugins, HTML/CSS.</sub>
 
 ### Projects
 
