@@ -4,7 +4,7 @@
 
 I'm a 1st-year student at **Epitech Marseille**. I mostly write **C** on Linux: Unix system programming, small 2D games with CSFML, and algorithms.<br>
 I like building tools that make everyday life easier. Next on my list: a home server and ESP32 boards to control my air conditioning.<br>
-I'm **looking for an internship**. Feel free to contact me: **tristan.lefort@epitech.eu** or on [LinkedIn](https://www.linkedin.com/in/tristan-lefort-080807441/)
+I'm **looking for an internship**. Feel free to contact me: **tristan.lefort@epitech.eu** or on [LinkedIn](https://www.linkedin.com/in/tristan-lefort/)
 
 ### Tech
 
